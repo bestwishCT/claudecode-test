@@ -38,6 +38,43 @@ ssh -o StrictHostKeyChecking=no root@192.168.130.26 "kubectl get pods -A"
 
 ---
 
+## GitHub 仓库
+
+- **用户名**：bestwishCT
+- **仓库地址**：https://github.com/bestwishCT/claudecode-test.git
+- **默认分支**：main
+- **认证方式**：Personal Access Token（HTTPS）
+
+### 常用 Git 命令
+
+```powershell
+# 查看状态
+git status
+
+# 提交并推送
+git add .
+git commit -m "描述信息"
+git push origin main
+
+# 拉取最新
+git pull origin main
+```
+
+> Token 不存入文件，推送前通过以下方式临时设置：
+> `git remote set-url origin "https://<TOKEN>@github.com/bestwishCT/claudecode-test.git"`
+
+---
+
+## 项目文件说明
+
+| 文件 | 说明 |
+|------|------|
+| `CLAUDE.md` | Claude Code 项目上下文配置（本文件） |
+| `claude-code-best-practices.md` | Claude Code 使用最佳实践文档 |
+| `Claude-Code-安装与使用手册.md` | Claude Code 安装与使用手册 |
+
+---
+
 ## 操作规范
 
 - 所有 `kubectl delete` 操作执行前必须确认
